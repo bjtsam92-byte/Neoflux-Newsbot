@@ -1,0 +1,14 @@
+{
+  "languages": ["pt","en","es","fr","de"],
+  "rssFeeds": [
+    "https://news.google.com/rss/search?q=intelig%C3%AAncia+artificial&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+    "https://techcrunch.com/feed/",
+    "https://www.wired.com/feed/rss",
+    "https://www.exame.com/rss/",
+    "https://www.entrepreneur.com/topic/technology/rss"
+  ],
+  "postPathTemplate": "posts/{lang}/{date}-{slug}.md",
+  "defaultAuthor": "Neoflux.IA Bot",
+  "siteBaseUrl": "https://neofluxia.netlify.app",
+  "maxPostsPerRun": 6
+}

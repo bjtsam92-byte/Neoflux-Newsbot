@@ -1,0 +1,14 @@
+{
+  "name": "neoflux-newsbot",
+  "version": "1.0.0",
+  "main": "scripts/newsbot.js",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/newsbot.js"
+  },
+  "dependencies": {
+    "node-fetch": "^2.6.7",
+    "rss-parser": "^3.12.0",
+    "octokit": "^2.0.19"
+  }
+}
